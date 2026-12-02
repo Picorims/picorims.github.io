@@ -23,7 +23,12 @@
 	</h3>
 {/snippet}
 
-<img class="thumbnail" src={thumbnail} alt="illustration with a person across a rock, listening to music and showing signs of sadness, in the middle of a desertic area at night, with a forest and a hidden festive campfire in the background." />
+<figure>
+	<img class="thumbnail" src={thumbnail} alt="illustration with a person across a rock, listening to music and showing signs of sadness, in the middle of a desertic area at night, with a forest and a hidden festive campfire in the background." />
+	<figcaption>
+		Picorims, 25 November 2026. <a href="https://youtu.be/olU8VLA8nxE">https://youtu.be/olU8VLA8nxE</a>
+	</figcaption>
+</figure>
 
 <h1>AI Stance</h1>
 <div role="doc-subtitle" class="subtitle">Last updated: 16 November 2026</div>
@@ -485,11 +490,15 @@
 		counter-reset: heading;
 	}
 
+	figure,
 	img.thumbnail {
 		display: block;
 		width: 100%;
 		max-width: 1169px;
 		margin: auto;
+	}
+	figcaption {
+		margin: 0.25rem;
 	}
 
 	div.subtitle {
